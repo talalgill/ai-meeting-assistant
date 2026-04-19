@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Audio Data (Sovereign Privacy)
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Flet
+.flet/
